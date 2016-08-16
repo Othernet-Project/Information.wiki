@@ -18,7 +18,7 @@ EIRP: 18 dBW
 Polarization: RHCP  
 Coverage area: All of Africa, Europe (including Iceland), Middle and Near East.   
 
-### I4F1-APAC at 144W  
+### I4F1-APAC at 144E  
 Center frequency: 1545.525 MHz  
 Channel bandwidth: 5 kHz  
 EIRP: 18 dBW  
