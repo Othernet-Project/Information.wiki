@@ -5,7 +5,7 @@ Outernet is a global broadcast service. We currently provide a 2kbps community-d
 ![Outernet Coverage Map](http://www.inmarsat.com/wp-content/uploads/2015/03/alphasat_i-4_647x413.jpg)
 
 ### I4F3-Americas at 98W  
-Center frequency: 1538.8725 MHz  
+Center frequency: 1539.8725 MHz  
 Channel bandwidth: 5 kHz  
 EIRP: 18 dBW  
 Polarization: RHCP  
@@ -19,7 +19,7 @@ Polarization: RHCP
 Coverage area: All of Africa, Europe (including Iceland), Middle and Near East.   
 
 ### I4F1-APAC at 144E  
-Center frequency: 1545.525 MHz  
+Center frequency: 1545.9525 MHz  
 Channel bandwidth: 5 kHz  
 EIRP: 18 dBW  
 Polarization: RHCP  
