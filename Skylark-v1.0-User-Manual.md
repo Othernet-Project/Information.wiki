@@ -1,4 +1,4 @@
-How Outernet Works
+### How Outernet Works
 Components
   Hardware Specifications For Outernet Reception
   How The Components Work Together
