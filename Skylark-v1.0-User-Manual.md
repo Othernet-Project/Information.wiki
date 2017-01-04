@@ -1,5 +1,5 @@
 ### How Outernet Works
-Components
+# Components
   Hardware Specifications For Outernet Reception
   How The Components Work Together
 Outernet Software: Skylark
