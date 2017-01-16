@@ -1,4 +1,5 @@
 ## ***Mobile support is a work in progress. We are actively working on this issue. 
+### For 
 
 ## How Outernet Works
 Outernet provides a unique service that we refer to as filecasting. We send files over Inmarsat satellites, which transmit radio waves in the L-Band frequency range. These waves are received by the radio on the receiver, which turns them back into files, which are then stored on the receiver.  The receiver emits a WiFi hotspot, allowing access to the saved files through a web browser.
@@ -9,10 +10,10 @@ There are 5 components required to build and operate a L-Band receiver:
 * L-Band Antenna
 * Amplifier
 * Software-defined Radio (SDR)
-* Skylark software on a single-board computer (C.H.I.P.)
+* Skylark software on a single-board computer (CHIP)
 * Power source
 
-All of the required components are included in Outernet’s full DIY Receiver Kit with C.H.I.P. and a battery. For specifications of these Kit components, see Appendix 3. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
+All of the required components are included in Outernet’s full DIY Receiver Kit with CHIP and a battery. For specifications of these Kit components, see Appendix 3. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
 
 ###  Hardware Specifications For Outernet Reception
 **L-Band Air Gap Patch Antenna:** We strongly recommend purchasing from us (included in the kit).
@@ -33,9 +34,9 @@ All of the required components are included in Outernet’s full DIY Receiver Ki
 * Voltage: 3.0V - 5.5V
 * Current draw: 25 mA
 
-**C.H.I.P.:** 
+**CHIP:** 
 * Skylark demodulates and decodes the signal. Read more about Skylark on page 6.
-* If purchased with a kit, C.H.I.P. comes with Skylark pre-installed. 
+* If purchased with a kit, CHIP comes with Skylark pre-installed. 
 
 **Power:** The receiver requires 2 Watts of power.
 
@@ -51,8 +52,8 @@ All of the required components are included in Outernet’s full DIY Receiver Ki
 1. Install the Skylark or demodulation software on your chosen computer device, if not already installed (see page 6).
 2. Connect the male connector of the Antenna to the female connector of the Amplifier.
 3. Connect the male connector of the Amplifier to the female connector of the SDR.
-4. Insert the SDR USB into the USB port of C.H.I.P.
-5. Connect power to the C.H.I.P. (RAV Battery shown). If the C.H.I.P does not light up, press the C.H.I.P. power button.
+4. Insert the SDR USB into the USB port of CHIP
+5. Connect power to the CHIP (RAV Battery shown). If the C.H.I.P does not light up, press the CHIP power button.
 <br>
 ![](https://github.com/Outernet-Project/Information/blob/master/kit1.jpg)
 
@@ -74,8 +75,8 @@ The software components involved in this process are:
 * web-based UI (Skylark)
 
 
-###  FLASH SKYLARK ON C.H.I.P.
-Users with a C.H.I.P. with preinstalled software purchased from Outernet may skip this section. <br> <br>
+###  FLASH SKYLARK ON CHIP
+Users with a CHIP with preinstalled software purchased from Outernet may skip this section. <br> <br>
 **Important:** This method of Flashing the CHIP (FEL Flashing/Clean Flashing) will clear all your old received files stored on the CHIP, and any configuration you have done. Make backups of the files before you start this process if you wish to keep them. <br> <br>
 Arrange these first:<br>
 
@@ -257,11 +258,11 @@ Outernet Frequency: 1545.9525 MHz<br>
 ## Appendix 2: Storage
 
 ###  Available Storage
-Skylark has NAND flash on C.H.I.P., about 1GB available for received content
+Skylark has NAND flash on CHIP, about 1GB available for received content
 
 ###  Adding External Storage
 Add an external storage device via a USB hub to expand the built-in storage available. This is recommended for experienced users and those who are comfortable experimenting. <br>
-To expand the storage of C.H.I.P., use a USB hub to attach an external storage device. Only one external storage device can be used at a time:  
+To expand the storage of CHIP, use a USB hub to attach an external storage device. Only one external storage device can be used at a time:  
 * A USB external hard disk
 * A USB flash disk (also known as a USB stick, or thumb drive)
 
@@ -269,9 +270,9 @@ To expand the storage of C.H.I.P., use a USB hub to attach an external storage d
 Once the external drive is added, Skylark will need to re-index any content already saved on Internal Storage, which may take a few minutes.  
 
 ## Appendix 3: DIY Kit Component Specifications
-* **Internal storage:** 4 GB (1 GB available for Content)
+* **Internal storage:** 8 GB (7 GB available for Content)
 * **External storage (optional):** Up to one storage device
-* **Wi-Fi range:** 5ft./1m
+* **Wi-Fi range:** 10ft./3m
 * **Wi-Fi maximum clients:** 6
 * **Power Requirements:** 2 Watt Battery or USB Power
 
@@ -297,20 +298,19 @@ Once the external drive is added, Skylark will need to re-index any content alre
 * Ultra-low phase noise 0.5PPM TCXO
 * RF-suitable voltage regulator custom heatsink
 * SMA female connector
-* SDR frequency range of approximately 25MHz-2200MHz
 * Bias tee enabled
 * Dimensions: 8.5 x 1.3 x 1.7 cm
 * Weight: 0.8 oz
  
 
-**C.H.I.P. Single Board Computer by The Next Thing Specifications:**
+**CHIP Single Board Computer by The Next Thing Specifications:**
  
 * Comes with Skylark pre-installed
 * WiFi built in
 * 1GHz Processor
-* 4GB storage
+* 8GB storage
 * 512 MB RAM
-* Bluetooth 4.0
+
  
 
 **RAVPower External Battery Pack Specifications:**
