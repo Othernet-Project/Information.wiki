@@ -12,7 +12,7 @@ There are 5 components required to build and operate a L-Band receiver:
 All of the required components are included in Outernet’s full DIY Receiver Kit with C.H.I.P. and a battery. For specifications of these Kit components, see Appendix 3. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
 
 ###  Hardware Specifications For Outernet Reception
-L-Band Air Gap Patch Antenna: We strongly recommend purchasing this from us (included in the kit).
+L-Band Air Gap Patch Antenna: We strongly recommend purchasing from us (included in the kit).
 * Center frequency: 1542 MHz
 * 8dbi signal transmission
 * SMA male connector
@@ -37,11 +37,11 @@ C.H.I.P.:
 Power: The receiver requires 2 Watts of power.
 
 ###  How The Components Work Together
-Antenna		Tuned specifically for the L-band.
-Amplifier	Reduces system noise, boosts gain, and amplifies the signal. The green light indicates the amplifier is receiving power.
-SDR Tuner		Tunes into a particular frequency within the amplified signal and passes the signal to the computer running the demodulation software.
-Computer	Runs software that demodulates and decodes the signal, and manages the received files.
-Battery	An external battery or USB power is required to power the device.	
+**Antenna**:  Tuned specifically for the L-band.
+Amplifier:  Reduces system noise, boosts gain, and amplifies the signal. The green light indicates the amplifier is receiving power.
+SDR Tuner:  Tunes into a particular frequency within the amplified signal and passes the signal to the computer running the demodulation software.
+Computer:  Runs software that demodulates and decodes the signal, and manages the received files.
+Battery:  An external battery or USB power is required to power the device.	
 
 ## Outernet Software: Skylark
 ### How Skylark Works
