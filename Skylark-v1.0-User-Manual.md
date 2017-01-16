@@ -207,7 +207,6 @@ Access encyclopedia-like information through the Wikipedia application.
 * Make sure the correct satellite preset is selected in Tuner settings.
 * If you are seeing that data packets are being received the Tuner settings section, but the files say "waiting for data…", please wait for at least 5 minutes. File names are not visible until signaling data is received, which may take up to 5 minutes.
 * Check that you have enough storage space under Storage Devices and plug in an external storage device as needed (Appendix 2).
-
 <br>
 **If applications are not receiving data**
 * Check that there is a signal lock and packets are being received.
@@ -220,20 +219,38 @@ Access encyclopedia-like information through the Wikipedia application.
 
 ## Technical Support
 The quickest way to find answers or get support is to visit our forum or read our documentation.
-<br>
+<br><br>
 **FORUM** <br>
-Our team is active on the forums, and often users have already found resolutions to common questions. If a question has not already been addressed in a previous posting, our developers will quickly respond to new posts: http://forums.outernet.is  <br>
+Our team is active on the forums, and often users have already found resolutions to common questions. If a question has not already been addressed in a previous posting, our developers will quickly respond to new posts: http://forums.outernet.is  <br><br>
 **DOCUMENTATION**<br>
-Documentation of our software is available on our website: https://outernet.is/docs<br>
+Documentation of our software is available on our website: https://outernet.is/docs<br><br>
 **GITHUB**<br>
-Most of our code is open-source. View our code on GitHub: http://github.com/Outernet-Project/<br>
+Most of our code is open-source. View our code on GitHub: http://github.com/Outernet-Project/<br><br>
 **CONTACT US**<br>
-For questions related to an order, contact us using the form on our website: https://outernet.is/about/<br>
+For questions related to an order, contact us using the form on our website: https://outernet.is/about/<br><br>
 **SOCIAL MEDIA**<br>
 Facebook: facebook.com/OuternetForAll/<br>
 Twitter: @OuternetForAll<br>
 
-## Appendix 1: Choosing the Satellite
+## Appendix 1: Choosing a Satellite
+Outernet filecasts over three Inmarsat satellites offering coverage on every continent and on open waters. All satellites use L-Band and have a bitrate of 2kbps, or 20MB of content per day. 
+
+##I-4 F3 Americas ##
+Position: 98°W
+Coverage: North, South, and Central America, Pacific and Atlantic Oceans
+Outernet Frequency: 1539.8725 MHz
+
+##Alphasat##
+Position: 25°E
+Coverage: Europe, Africa, Middle East, East Asia, Atlantic and Indian Oceans
+Outernet Frequency: 1545.94 MHz
+
+##I-4 F1 APAC (Asia-Pacific) ##
+Position: 144.0°E
+Coverage: Asia, Australia, Pacific and Indian Oceans 
+Outernet Frequency: 1545.9525 MHz
+
+
 ## Appendix 2: Storage
 ###  Available Storage
 ###  Adding External Storage
