@@ -3,6 +3,8 @@ Outernet provides a unique service that we refer to as filecasting. We send file
 
 ### Components
 There are 5 components required to build and operate a L-Band receiver:
+* L-Band
+Amplifier
 •	* L-Band Antenna
 •	Amplifier
 •	Software-defined Radio (SDR)
