@@ -9,30 +9,30 @@ There are 5 components required to build and operate a L-Band receiver:
 * Skylark software on a single-board computer (C.H.I.P.)
 * Power source
 
-All of the required components are included in Outernet’s full DIY Receiver Kit with C.H.I.P. and a battery. For specifications of these Kit components, see Appendix 5. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
+All of the required components are included in Outernet’s full DIY Receiver Kit with C.H.I.P. and a battery. For specifications of these Kit components, see Appendix 3. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
 
 ###  Hardware Specifications For Outernet Reception
 L-Band Air Gap Patch Antenna: We strongly recommend purchasing this from us (included in the kit).
-•	Center frequency: 1542 MHz
-•	8dbi signal transmission
-•	SMA male connector
+* Center frequency: 1542 MHz
+* 8dbi signal transmission
+* SMA male connector
 
 Software Defined Radio (SDR) Tuner Dongle:
-•	Ultra-low phase noise 0.5PPM TCXO
-•	RF-suitable voltage regulator custom heatsink
-•	SMA female connector
-•	SDR frequency range of approximately 25MHz-2200MHz
-•	Must have a bias tee enabled for use with the Outernet Amplifier
+* Ultra-low phase noise 0.5PPM TCXO
+* RF-suitable voltage regulator custom heatsink
+* SMA female connector
+* SDR frequency range of approximately 25MHz-2200MHz
+* Must have a bias tee enabled for use with the Outernet Amplifier
 
 Amplifier:
-•	Center frequency: 1542 MHz
-•	Gain: 34 dB
-•	Voltage: 3.0V - 5.5V
-•	Current draw: 25 mA
+* Center frequency: 1542 MHz
+* Gain: 34 dB
+* Voltage: 3.0V - 5.5V
+* Current draw: 25 mA
 
 C.H.I.P.: 
-•	Skylark demodulates and decodes the signal. Read more about Skylark on page 6.
-•	If purchased with a kit, C.H.I.P. comes with Skylark pre-installed. 
+* Skylark demodulates and decodes the signal. Read more about Skylark on page 6.
+* If purchased with a kit, C.H.I.P. comes with Skylark pre-installed. 
 
 Power: The receiver requires 2 Watts of power.
 
