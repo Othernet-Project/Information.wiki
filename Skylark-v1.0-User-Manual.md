@@ -3,13 +3,11 @@ Outernet provides a unique service that we refer to as filecasting. We send file
 
 ### Components
 There are 5 components required to build and operate a L-Band receiver:
-* L-Band
-Amplifier
-•	* L-Band Antenna
-•	Amplifier
-•	Software-defined Radio (SDR)
-•	Skylark software on a single-board computer (C.H.I.P.)
-•	Power source
+* L-Band Antenna
+* Amplifier
+* Software-defined Radio (SDR)
+* Skylark software on a single-board computer (C.H.I.P.)
+* Power source
 
 All of the required components are included in Outernet’s full DIY Receiver Kit with C.H.I.P. and a battery. For specifications of these Kit components, see Appendix 5. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
 
