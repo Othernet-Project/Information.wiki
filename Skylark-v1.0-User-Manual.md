@@ -262,15 +262,16 @@ Add an external storage device via a USB hub to expand the built-in storage avai
 To expand the storage of C.H.I.P., use a USB hub to attach an external storage device. Only one external storage device can be used at a time:  
 * A USB external hard disk
 * A USB flash disk (also known as a USB stick, or thumb drive)
-The device may be formatted using one of the filesystem formats: NTFS, FAT32, and Ext2, Ext3, and Ext4 on Linux). 
+
+<br>The device may be formatted using one of the filesystem formats: NTFS, FAT32, and Ext2, Ext3, and Ext4 on Linux). 
 Once the external drive is added, Skylark will need to re-index any content already saved on Internal Storage, which may take a few minutes.  
 
 ## Appendix 3: DIY Kit Component Specifications
-**Internal storage:** 4 GB (1 GB available for Content)<br>
-**External storage (optional):** Up to one storage device <br>	 
-**Wi-Fi range:** 5ft./1m <br>
-**Wi-Fi maximum clients:** 6	<br>							
-**Power Requirements:** 2 Watt Battery or USB Power<br>
+* **Internal storage:** 4 GB (1 GB available for Content)
+* **External storage (optional):** Up to one storage device
+* **Wi-Fi range:** 5ft./1m
+* **Wi-Fi maximum clients:** 6
+* **Power Requirements:** 2 Watt Battery or USB Power
 
 **Outernet L-Band Air Gap Patch Antenna RHCP Specifications:**
 * Center frequency: 1542 MHz
