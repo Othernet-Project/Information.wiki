@@ -207,6 +207,7 @@ Access encyclopedia-like information through the Wikipedia application.
 * Make sure the correct satellite preset is selected in Tuner settings.
 * If you are seeing that data packets are being received the Tuner settings section, but the files say "waiting for data…", please wait for at least 5 minutes. File names are not visible until signaling data is received, which may take up to 5 minutes.
 * Check that you have enough storage space under Storage Devices and plug in an external storage device as needed (Appendix 2).
+
 <br>
 **If applications are not receiving data**
 * Check that there is a signal lock and packets are being received.
@@ -235,20 +236,20 @@ Twitter: @OuternetForAll<br>
 ## Appendix 1: Choosing a Satellite
 Outernet filecasts over three Inmarsat satellites offering coverage on every continent and on open waters. All satellites use L-Band and have a bitrate of 2kbps, or 20MB of content per day. 
 
-**I-4 F3 Americas **
-Position: 98°W
-Coverage: North, South, and Central America, Pacific and Atlantic Oceans
-Outernet Frequency: 1539.8725 MHz
+**I-4 F3 Americas** <br>
+Position: 98°W<br>
+Coverage: North, South, and Central America, Pacific and Atlantic Oceans<br>
+Outernet Frequency: 1539.8725 MHz<br>
 
-**Alphasat**
-Position: 25°E
-Coverage: Europe, Africa, Middle East, East Asia, Atlantic and Indian Oceans
-Outernet Frequency: 1545.94 MHz
+**Alphasat**<br>
+Position: 25°E<br>
+Coverage: Europe, Africa, Middle East, East Asia, Atlantic and Indian Oceans<br>
+Outernet Frequency: 1545.94 MHz<br>
 
-**I-4 F1 APAC (Asia-Pacific) **
-Position: 144.0°E
-Coverage: Asia, Australia, Pacific and Indian Oceans 
-Outernet Frequency: 1545.9525 MHz
+**I-4 F1 APAC (Asia-Pacific)**<br>
+Position: 144.0°E<br>
+Coverage: Asia, Australia, Pacific and Indian Oceans <br>
+Outernet Frequency: 1545.9525 MHz<br>
 
 
 ## Appendix 2: Storage
