@@ -12,36 +12,47 @@ There are 5 components required to build and operate a L-Band receiver:
 All of the required components are included in Outernet’s full DIY Receiver Kit with C.H.I.P. and a battery. For specifications of these Kit components, see Appendix 3. For hobbyists and tinkers, the L-Band hardware can also be used for Inmarsat reception, including SafetyNET, EGC, and AERO.
 
 ###  Hardware Specifications For Outernet Reception
-L-Band Air Gap Patch Antenna: We strongly recommend purchasing from us (included in the kit).
+**L-Band Air Gap Patch Antenna:** We strongly recommend purchasing from us (included in the kit).
 * Center frequency: 1542 MHz
 * 8dbi signal transmission
 * SMA male connector
 
-Software Defined Radio (SDR) Tuner Dongle:
+**Software Defined Radio (SDR) Tuner Dongle:**
 * Ultra-low phase noise 0.5PPM TCXO
 * RF-suitable voltage regulator custom heatsink
 * SMA female connector
 * SDR frequency range of approximately 25MHz-2200MHz
 * Must have a bias tee enabled for use with the Outernet Amplifier
 
-Amplifier:
+**Amplifier:**
 * Center frequency: 1542 MHz
 * Gain: 34 dB
 * Voltage: 3.0V - 5.5V
 * Current draw: 25 mA
 
-C.H.I.P.: 
+**C.H.I.P.:** 
 * Skylark demodulates and decodes the signal. Read more about Skylark on page 6.
 * If purchased with a kit, C.H.I.P. comes with Skylark pre-installed. 
 
-Power: The receiver requires 2 Watts of power.
+**Power:** The receiver requires 2 Watts of power.
 
 ###  How The Components Work Together
-**Antenna**:  Tuned specifically for the L-band.
-Amplifier:  Reduces system noise, boosts gain, and amplifies the signal. The green light indicates the amplifier is receiving power.
-SDR Tuner:  Tunes into a particular frequency within the amplified signal and passes the signal to the computer running the demodulation software.
-Computer:  Runs software that demodulates and decodes the signal, and manages the received files.
-Battery:  An external battery or USB power is required to power the device.	
+**Antenna:**  Tuned specifically for the L-band. <br>
+**Amplifier:**  Reduces system noise, boosts gain, and amplifies the signal. The green light indicates the amplifier is receiving power.<br>
+**SDR Tuner:**  Tunes into a particular frequency within the amplified signal and passes the signal to the computer running the demodulation software.<br>
+**Computer:**  Runs software that demodulates and decodes the signal, and manages the received files.<br>
+**Battery:**  An external battery or USB power is required to power the device.	<br>
+
+## Getting Started
+### DIY RECEIVER ASSEMBLY
+1. Install the Skylark or demodulation software on your chosen computer device, if not already installed (see page 6).
+2. Connect the male connector of the Antenna to the female connector of the Amplifier.
+3. Connect the male connector of the Amplifier to the female connector of the SDR.
+4. Insert the SDR USB into the USB port of C.H.I.P.
+5. Connect power to the C.H.I.P. (RAV Battery shown). If the C.H.I.P does not light up, press the C.H.I.P. power button.
+
+
+###  Install Skylark On Your Device
 
 ## Outernet Software: Skylark
 ### How Skylark Works
