@@ -234,8 +234,8 @@ Facebook: facebook.com/OuternetForAll/<br>
 Twitter: @OuternetForAll<br>
 
 ## Appendix 1: Choosing a Satellite
-Outernet filecasts over three Inmarsat satellites offering coverage on every continent and on open waters. All satellites use L-Band and have a bitrate of 2kbps, or 20MB of content per day. 
-
+Outernet filecasts over three Inmarsat satellites offering coverage on every continent and on open waters. All satellites use L-Band and have a bitrate of 2kbps, or 20MB of content per day. <br>
+![](https://github.com/Outernet-Project/Information/blob/master/sat.jpg)<br>
 **I-4 F3 Americas** <br>
 Position: 98°W<br>
 Coverage: North, South, and Central America, Pacific and Atlantic Oceans<br>
