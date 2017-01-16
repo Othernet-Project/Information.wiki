@@ -176,7 +176,7 @@ You may browse through the applications to understand each application’s funct
 <br>
 ![](https://github.com/Outernet-Project/Information/blob/master/2.PNG)
 <br>
-**FILE MANAGER** 
+**FILE MANAGER**  <br>
 Skylark’s File Manager organizes content in a file structure format, the way a computer organizes files.  Click through the folders to find content. To delete a file or folder, right-click its name and select **Delete**. You may interact with files while connected to the receiver, or, for off-line access, right-click on the file and select “Download to computer” to download onto your device  for later use. 
 
 **NETWORK** <br>
@@ -219,6 +219,19 @@ Access encyclopedia-like information through the Wikipedia application.
 * Firmware images are updated over the air, so as long as the device is tuned in, it will automatically update by receiving the new firmware package.
 
 ## Technical Support
+The quickest way to find answers or get support is to visit our forum or read our documentation.
+<br>
+**FORUM** <br>
+Our team is active on the forums, and often users have already found resolutions to common questions. If a question has not already been addressed in a previous posting, our developers will quickly respond to new posts: http://forums.outernet.is  <br>
+**DOCUMENTATION**<br>
+Documentation of our software is available on our website: https://outernet.is/docs<br>
+**GITHUB**<br>
+Most of our code is open-source. View our code on GitHub: http://github.com/Outernet-Project/<br>
+**CONTACT US**<br>
+For questions related to an order, contact us using the form on our website: https://outernet.is/about/<br>
+**SOCIAL MEDIA**<br>
+Facebook: facebook.com/OuternetForAll/<br>
+Twitter: @OuternetForAll<br>
 
 ## Appendix 1: Choosing the Satellite
 ## Appendix 2: Storage
