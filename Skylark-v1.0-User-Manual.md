@@ -173,18 +173,19 @@ The **User Icon** in the upper right enables you to logout.
 
 ###  Applications
 You may browse through the applications to understand each application’s functionality. Here, we will describe a few. <br>
-**FILE MANAGER** 
+<br>
 ![](https://github.com/Outernet-Project/Information/blob/master/2.PNG)
-
+<br>
+**FILE MANAGER** 
 Skylark’s File Manager organizes content in a file structure format, the way a computer organizes files.  Click through the folders to find content. To delete a file or folder, right-click its name and select **Delete**. You may interact with files while connected to the receiver, or, for off-line access, right-click on the file and select “Download to computer” to download onto your device  for later use. 
 
 **NETWORK** <br>
 The network application provides information and settings for the built-in WiFi. Do not modify the pre-configured settings unless you are confident in what you are doing. To modify, follow these steps:
-* Network Mode – select “connect to a wifi router” and enter the credentials of your own internet WiFi access point to allow the receiver to send anonymous signal strength information to http://status.outernet.is/. This information helps us impove our service. 
-* Hotspot Config - rename the Outernet WiFi. Check “Do not show in scan lists” to keep it from appearing in the available WiFi networks on devices.
-* Country – Set the WiFi to regional standards. 
-* Channel – Set WiFi Channel.
-* Security – Enable to require users to provide a password to connect to the device’s WiFi.
+* **Network Mode** – select “connect to a wifi router” and enter the credentials of your own internet WiFi access point to allow the receiver to send anonymous signal strength information to http://status.outernet.is/. This information helps us impove our service. 
+* **Hotspot Config** - rename the Outernet WiFi. Check “Do not show in scan lists” to keep it from appearing in the available WiFi networks on devices.
+* **Country** – Set the WiFi to regional standards. 
+* **Channel** – Set WiFi Channel.
+* **Security** – Enable to require users to provide a password to connect to the device’s WiFi.
 
 <br>
 **WEATHER**<br>
@@ -192,7 +193,7 @@ The weather application delivers live interactive weather information (using NOA
 <br>
 **WHAT’S NEW** <br>
 Through What’s New, you can see the latest files, up to files received in the last 365 days. 
-<br>
+<br><br>
 **WIKIPEDIA**<br>
 Access encyclopedia-like information through the Wikipedia application. 
 
@@ -214,10 +215,11 @@ Access encyclopedia-like information through the Wikipedia application.
 * Try restarting the receiver.
 * Check that you have enough storage space under Storage Devices and plug in an external storage device as needed (Appendix 2).
 
-Is my firmware up-to-date?
-•	Firmware images are updated over the air, so as long as the device is tuned in, it will automatically update by receiving the new firmware package.
+**Is my firmware up-to-date?**
+* Firmware images are updated over the air, so as long as the device is tuned in, it will automatically update by receiving the new firmware package.
 
 ## Technical Support
+
 ## Appendix 1: Choosing the Satellite
 ## Appendix 2: Storage
 ###  Available Storage
