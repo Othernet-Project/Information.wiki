@@ -54,7 +54,7 @@ All of the required components are included in Outernet’s full DIY Receiver Ki
 4. Insert the SDR USB into the USB port of C.H.I.P.
 5. Connect power to the C.H.I.P. (RAV Battery shown). If the C.H.I.P does not light up, press the C.H.I.P. power button.
 <br>
-![](https://github.com/Outernet-Project/Information/blob/master/Kit%20-%20Copy.png)
+![](https://github.com/Outernet-Project/Information/blob/master/kit1.jpg)
 
 ###  SET UP THE RECEIVER
 After assembly, use a Wi-Fi enabled device to complete the receiver set up:
