@@ -235,24 +235,92 @@ Twitter: @OuternetForAll<br>
 ## Appendix 1: Choosing a Satellite
 Outernet filecasts over three Inmarsat satellites offering coverage on every continent and on open waters. All satellites use L-Band and have a bitrate of 2kbps, or 20MB of content per day. 
 
-##I-4 F3 Americas ##
+**I-4 F3 Americas **
 Position: 98°W
 Coverage: North, South, and Central America, Pacific and Atlantic Oceans
 Outernet Frequency: 1539.8725 MHz
 
-##Alphasat##
+**Alphasat**
 Position: 25°E
 Coverage: Europe, Africa, Middle East, East Asia, Atlantic and Indian Oceans
 Outernet Frequency: 1545.94 MHz
 
-##I-4 F1 APAC (Asia-Pacific) ##
+**I-4 F1 APAC (Asia-Pacific) **
 Position: 144.0°E
 Coverage: Asia, Australia, Pacific and Indian Oceans 
 Outernet Frequency: 1545.9525 MHz
 
 
 ## Appendix 2: Storage
+
 ###  Available Storage
+Skylark has NAND flash on C.H.I.P., about 1GB available for received content
+
 ###  Adding External Storage
+Add an external storage device via a USB hub to expand the built-in storage available. This is recommended for experienced users and those who are comfortable experimenting. 
+To expand the storage of C.H.I.P., use a USB hub to attach an external storage device. Only one external storage device can be used at a time:  
+•	A USB external hard disk
+•	A USB flash disk (also known as a USB stick, or thumb drive)
+The device may be formatted using one of the filesystem formats: NTFS, FAT32, and Ext2, Ext3, and Ext4 on Linux). 
+Once the external drive is added, Skylark will need to re-index any content already saved on Internal Storage, which may take a few minutes.  
+
 ## Appendix 3: DIY Kit Component Specifications
+Internal storage	4 GB (1 GB available for Content)
+External storage (optional)	Up to one storage device 	 
+Wi-Fi range	5 ft.  / 1 m
+Wi-Fi maximum clients	6								
+Power Requirements	2 Watt Battery or USB Power	
+Outernet L-Band Air Gap Patch Antenna RHCP Specifications:
+ 
+•	Center frequency: 1542 MHz
+•	8dbi
+•	4 in SMA male connector
+•	Dimensions: 12cm x 12 cm x 1.5 cm
+•	Weight: 3.5 oz
+ 
+
+Outernet/Inmarsat Amplifier Specifications:
+ 
+•	Center Frequency: 1542 MHz
+•	Gain: 34 dB
+•	Voltage: 3.0V - 5.5V
+•	Current draw: 25 mA
+•	Dimensions: 6.5 x 1.5 x 2.5 cm
+•	Weight: 0.3 oz
+ 
+
+Outernet Elonics RTL-SDR Tuner Specifications:
+ 
+•	Ultra-low phase noise 0.5PPM TCXO
+•	RF-suitable voltage regulator custom heatsink
+•	SMA female connector
+•	SDR frequency range of approximately 25MHz-2200MHz
+•	Bias tee enabled
+•	Dimensions: 8.5 x 1.3 x 1.7 cm
+•	Weight: 0.8 oz
+ 
+
+C.H.I.P. Single Board Computer by The Next Thing Specifications:
+ 
+•	Comes with Skylark pre-installed
+•	WiFi built in
+•	1GHz Processor
+•	4GB storage
+•	512 MB RAM
+•	Bluetooth 4.0
+ 
+
+RAVPower External Battery Pack Specifications:
+ 
+•	Detects the optimal charging current a device needs
+•	Output: 5V/2.4A max 
+•	Input: DC 5V/2A (Standard Micro USB Port)
+•	Capacity: 10050mAh
+•	4 status LEDs keep you informed of remaining battery capacity
+•	iSmart Port Charging
+•	Dimensions: 3.8 x 2.4 x 0.9 inches
+•	Weight: 7.2 oz
+ 
+
+
 
