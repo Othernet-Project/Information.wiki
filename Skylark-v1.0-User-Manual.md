@@ -192,14 +192,16 @@ The network application provides information and settings for the built-in WiFi.
 
 <br>
 **WEATHER**<br>
-The weather application delivers live interactive weather information (using NOAA data). Data you can access includes but is not limited to wind vectors, temperatures, relative humidity, total precipitable water, total cloud water, mean sea level pressure and ocean currents.  
+The weather application delivers live interactive weather information (using NOAA data). Data you can access includes but is not limited to wind vectors, temperatures, relative humidity, total precipitable water, total cloud water, mean sea level pressure and ocean currents.  The actual data (for the previous 24 hours) is what is displayed when you select "Now". If you click "<<", older real data is shown. If you click ">>", into future days, then weather predictions are shown. 
 <br>
 **WHAT’S NEW** <br>
-Through What’s New, you can see the latest files, up to files received in the last 365 days. 
-<br><br>
+Through What’s New, you can see the recently received files. Only files received within the last 3 days are shown here. 
+<br>
 **WIKIPEDIA**<br>
 Access encyclopedia-like information through the Wikipedia application. 
 
+**News**<br>
+News from a variety of sources
 
 ## Troubleshooting 
 **No signal or not receiving any data**
@@ -216,10 +218,10 @@ Access encyclopedia-like information through the Wikipedia application.
 * Check that there is a signal lock and packets are being received.
 * Wait and give the receiver time to finish downloading content.
 * Try restarting the receiver.
-* Check that you have enough storage space under Storage Devices and plug in an external storage device as needed (Appendix 2).
+* Check that you have enough storage space under Storage Devices (Appendix 2).
 
 **Is my firmware up-to-date?**
-* Firmware images are updated over the air, so as long as the device is tuned in, it will automatically update by receiving the new firmware package.
+* Firmware images are updated over the air, so as long as the device is tuned in, it will automatically update by receiving the new firmware package. For very large changes though, it may not be possible to send them over the air, so it is recommended that users keep an eye on the forums at http://forums.outernet.is
 
 ## Technical Support
 The quickest way to find answers or get support is to visit our forum or read our documentation.
@@ -258,16 +260,13 @@ Outernet Frequency: 1545.9525 MHz<br>
 ## Appendix 2: Storage
 
 ###  Available Storage
-Skylark has NAND flash on CHIP, about 1GB available for received content
+Skylark has NAND flash on CHIP, about 7GB available for received content (on CHIPs shipped by us, 3GB on some CHIPS shipped by NTC).
 
 ###  Adding External Storage
-Add an external storage device via a USB hub to expand the built-in storage available. This is recommended for experienced users and those who are comfortable experimenting. <br>
-To expand the storage of CHIP, use a USB hub to attach an external storage device. Only one external storage device can be used at a time:  
-* A USB external hard disk
-* A USB flash disk (also known as a USB stick, or thumb drive)
 
-<br>The device may be formatted using one of the filesystem formats: NTFS, FAT32, and Ext2, Ext3, and Ext4 on Linux). 
-Once the external drive is added, Skylark will need to re-index any content already saved on Internal Storage, which may take a few minutes.  
+External storage may be used to add other data archives, to be used over the UI. Use of external storage to increase the available storage for downloads is no longer supported. 
+
+<br>The device may be formatted using one of the filesystem formats: FAT32, and Ext2, Ext3, and Ext4 on Linux). 
 
 ## Appendix 3: DIY Kit Component Specifications
 * **Internal storage:** 8 GB (7 GB available for Content)
