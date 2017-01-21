@@ -1,4 +1,5 @@
 ## ***Mobile support is a work in progress. We are actively working on this issue.***
+### **Login with username/password: “outernet” and “outernet”.
 
 ## How Outernet Works
 Outernet provides a unique service that we refer to as filecasting. We send files over Inmarsat satellites, which transmit radio waves in the L-Band frequency range. These waves are received by the radio on the receiver, which turns them back into files, which are then stored on the receiver.  The receiver emits a WiFi hotspot, allowing access to the saved files through a web browser.
