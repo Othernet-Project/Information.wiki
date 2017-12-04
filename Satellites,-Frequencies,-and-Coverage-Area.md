@@ -11,7 +11,7 @@ Polarization: RHCP
 Coverage area: All of North and South America, including all of the Caribbean, southern Greenland, and southeastern Alaska.   
 
 ### Alphasat at 25E  
-Center frequency: 1545.94 MHz  
+Center frequency: 1546.25 MHz  
 Channel bandwidth: 5 kHz  
 Polarization: RHCP  
 Coverage area: All of Africa, Europe (including Iceland), Middle and Near East.   
