@@ -1,3 +1,4 @@
+# ***THIS INFORMATION IS COMPLETELY OUT OF DATE. THE CURRENT COVERAGE AREA INCLUDES ONLY THE US AND EUROPE.***
 # Outernet Global L-band Coverage Area
 
 Outernet is a global broadcast service. We currently provide a 2kbps community-defined file delivery service to the whole world. Details of this packet radio service can be found below. 
